@@ -1,0 +1,92 @@
+═══════════════════════════════════════════════════════════════
+  PUSH TO GITHUB - COPY & PASTE THESE COMMANDS
+  Owner: Adarsh Kumar (adarshcollab09@gmail.com)
+═══════════════════════════════════════════════════════════════
+
+STEP 1: Create Repository on GitHub
+────────────────────────────────────
+1. Go to: https://github.com/new
+2. Repository name: medify-hospital-website
+3. Description: Professional medical website by Adarsh Kumar
+4. Public or Private: Your choice
+5. DO NOT check "Initialize with README"
+6. Click "Create repository"
+
+
+STEP 2: Copy Your GitHub Repository URL
+────────────────────────────────────
+After creating, GitHub shows a URL like:
+https://github.com/YOUR-USERNAME/medify-hospital-website.git
+
+Copy this URL!
+
+
+STEP 3: Run These Commands (Replace YOUR-USERNAME)
+────────────────────────────────────
+Copy and paste these commands one by one:
+
+git remote add origin https://github.com/YOUR-USERNAME/medify-hospital-website.git
+git branch -M main
+git push -u origin main
+
+
+STEP 4: Enter Credentials When Asked
+────────────────────────────────────
+Username: [Your GitHub username]
+Password: [Use Personal Access Token - NOT your password]
+
+
+═══════════════════════════════════════════════════════════════
+  PERSONAL ACCESS TOKEN (If you don't have one)
+═══════════════════════════════════════════════════════════════
+
+1. Go to: https://github.com/settings/tokens
+2. Click "Generate new token" → "Generate new token (classic)"
+3. Note: "Medify Hospital Website"
+4. Expiration: 90 days (or No expiration)
+5. Select scopes: ✓ repo (all checkboxes under repo)
+6. Click "Generate token"
+7. COPY THE TOKEN (you won't see it again!)
+8. Use this token as password when pushing
+
+
+═══════════════════════════════════════════════════════════════
+  AFTER SUCCESSFUL PUSH
+═══════════════════════════════════════════════════════════════
+
+Your code is now on GitHub! 🎉
+
+View at: https://github.com/YOUR-USERNAME/medify-hospital-website
+
+
+═══════════════════════════════════════════════════════════════
+  ENABLE FREE HOSTING (GitHub Pages)
+═══════════════════════════════════════════════════════════════
+
+1. Go to your repo → Settings → Pages
+2. Source: Deploy from branch
+3. Branch: main
+4. Folder: / (root)
+5. Click Save
+6. Wait 2 minutes
+7. Your site will be live at:
+   https://YOUR-USERNAME.github.io/medify-hospital-website/
+
+
+═══════════════════════════════════════════════════════════════
+  QUICK REFERENCE
+═══════════════════════════════════════════════════════════════
+
+Check status:        git status
+Add changes:         git add .
+Commit:              git commit -m "message"
+Push:                git push
+Pull:                git pull origin main
+
+═══════════════════════════════════════════════════════════════
+
+✅ Git is configured
+✅ Files are committed
+✅ Ready to push
+
+Just follow the steps above! 🚀
