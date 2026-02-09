@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medify - Trusted Specialist for Every Medical Need</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <span class="logo-text">Medify</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#doctors" class="nav-link">Doctors</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <select class="language-select">
+                    <option>EN</option>
+                    <option>ES</option>
+                    <option>FR</option>
+                </select>
+                <button class="btn-login">Login</button>
+                <button class="btn-register">Register</button>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-left">
+                <div class="hero-badge">
+                    <span class="badge-icon">✨</span>
+                    <span>WE ARE AVAILABLE</span>
+                </div>
+                <p class="hero-subtitle">Discover our latest medical</p>
+                
+                <div class="hero-stats-card">
+                    <div class="stats-avatars">
+                        <img src="https://i.pravatar.cc/40?img=1" alt="User">
+                        <img src="https://i.pravatar.cc/40?img=2" alt="User">
+                        <img src="https://i.pravatar.cc/40?img=3" alt="User">
+                    </div>
+                    <div class="stats-info">
+                        <h3>125<span>+</span></h3>
+                        <p>Total Health Staff</p>
+                    </div>
+                </div>
+
+                <h1 class="hero-title">
+                    Trusted Specialist<br>
+                    for Every <span class="text-blue">Medical</span><br>
+                    Need
+                </h1>
+
+                <div class="hero-buttons">
+                    <button class="btn-hero-primary">
+                        <i class="fas fa-calendar-check"></i>
+                        Schedule an Appointment
+                    </button>
+                    <button class="btn-hero-secondary">
+                        <i class="fas fa-play-circle"></i>
+                        Free Consult
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-right">
+                <div class="hero-image-container">
+                    <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=600&h=700&fit=crop" alt="Doctor" class="hero-doctor-img">
+                    
+                    <div class="floating-card card-1">
+                        <div class="card-icon">
+                            <i class="fas fa-bone"></i>
+                        </div>
+                        <div>
+                            <h4>Orthopedics</h4>
+                            <div class="card-avatars">
+                                <img src="https://i.pravatar.cc/30?img=4" alt="Doctor">
+                                <img src="https://i.pravatar.cc/30?img=5" alt="Doctor">
+                                <span>+2</span>
+                            </div>
+                            <p class="card-time">9 pm - 5 pm</p>
+                        </div>
+                    </div>
+
+                    <div class="floating-card card-2">
+                        <img src="https://i.pravatar.cc/60?img=8" alt="Patient" class="patient-avatar">
+                        <div>
+                            <p class="card-label">We'll Help You Feel Extraordinary Medical Services</p>
+                            <p class="card-name"><strong>Alex Maddox</strong></p>
+                            <p class="card-role">Dentist</p>
+                        </div>
+                    </div>
+
+                    <div class="floating-card card-3">
+                        <button class="specialty-btn">Cardiologist</button>
+                        <button class="specialty-btn active">Neurologist</button>
+                        <button class="specialty-btn">Dermatologist</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <h2>30M+</h2>
+                    <p>Global Users</p>
+                </div>
+                <div class="stat-item">
+                    <h2>30%</h2>
+                    <p>Ultra Savings rate</p>
+                </div>
+                <div class="stat-item">
+                    <h2>$100M</h2>
+                    <p>Capital raised</p>
+                </div>
+                <div class="stat-item">
+                    <h2>60+</h2>
+                    <p>Team Members</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Insight Section -->
+    <section class="insight-section">
+        <div class="container">
+            <div class="insight-content">
+                <div class="insight-card">
+                    <div class="insight-badge">
+                        <span>INSIGHT</span>
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <div class="insight-date">30/11/2024</div>
+                    <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?w=400&h=300&fit=crop" alt="Medical" class="insight-img">
+                    <h3>We are here to support your health</h3>
+                    <button class="btn-learn-more">
+                        Learn More
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+
+                <div class="insight-text">
+                    <span class="insight-label">INSIGHT</span>
+                    <h2>Our team of highly trained <span class="text-blue">medical</span> professionals is here to provide the best possible care.</h2>
+                    <button class="btn-learn-more-alt">
+                        LEARN MORE
+                        <i class="fas fa-arrow-right"></i>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-modern">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-left">
+                    <span class="section-label">ABOUT US</span>
+                    <h2>We are here to support your health at every stage and look forward</h2>
+                    <p>Medify is a healthcare platform that connects patients with trusted medical professionals. We provide comprehensive medical services with state-of-the-art facilities.</p>
+                    <button class="btn-primary">Learn More</button>
+                </div>
+                <div class="about-right">
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600&h=500&fit=crop" alt="Medical Team">
+                </div>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h4>LATEST IN HEALTHCARE SPECIALISTS</h4>
+                    <p>Our team consists of highly qualified specialists</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h4>ON-THE-NERVOUS SYSTEM SPECIALISTS</h4>
+                    <p>Expert neurologists for brain and nerve care</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon">
+                        <i class="fas fa-microscope"></i>
+                    </div>
+                    <h4>GENERAL SPINE CARE</h4>
+                    <p>Comprehensive spine treatment and care</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-modern">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">OUR SERVICES</span>
+                <h2>Discover our comprehensive range of medical services</h2>
+            </div>
+
+            <div class="services-carousel">
+                <div class="service-card-modern">
+                    <div class="service-badge">SCHEDULE</div>
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400&h=300&fit=crop" alt="Cardiology">
+                    <div class="service-content">
+                        <h3>Cardiology</h3>
+                        <p>Advanced heart care and cardiovascular treatments with state-of-the-art technology</p>
+                        <button class="btn-service">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="service-card-modern">
+                    <div class="service-badge blue">AVAILABLE</div>
+                    <img src="https://images.unsplash.com/photo-1559757175-5700dde675bc?w=400&h=300&fit=crop" alt="Neurology">
+                    <div class="service-content">
+                        <h3>Neurology</h3>
+                        <p>Expert care for brain and nervous system disorders with cutting-edge diagnostics</p>
+                        <button class="btn-service">Learn More</button>
+                    </div>
+                </div>
+
+                <div class="service-card-modern">
+                    <div class="service-badge">SCHEDULE</div>
+                    <img src="https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=400&h=300&fit=crop" alt="Orthopedics">
+                    <div class="service-content">
+                        <h3>Orthopedics</h3>
+                        <p>Comprehensive bone, joint, and muscle treatment with minimally invasive procedures</p>
+                        <button class="btn-service">Learn More</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="services-grid-alt">
+                <div class="service-item-alt">
+                    <i class="fas fa-baby"></i>
+                    <h4>Pediatrics</h4>
+                    <p>Specialized care for children</p>
+                </div>
+                <div class="service-item-alt">
+                    <i class="fas fa-x-ray"></i>
+                    <h4>Radiology</h4>
+                    <p>Advanced imaging services</p>
+                </div>
+                <div class="service-item-alt">
+                    <i class="fas fa-stethoscope"></i>
+                    <h4>General Medicine</h4>
+                    <p>Complete health checkups</p>
+                </div>
+                <div class="service-item-alt">
+                    <i class="fas fa-tooth"></i>
+                    <h4>Dentistry</h4>
+                    <p>Comprehensive dental care</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctors Section -->
+    <section id="doctors" class="doctors-modern">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">OUR EXPERTS</span>
+                <h2>Meet our team of highly trained medical professionals</h2>
+            </div>
+
+            <div class="doctors-grid-modern">
+                <div class="doctor-card-modern">
+                    <div class="doctor-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=500&fit=crop" alt="Dr. Sarah Johnson">
+                        <div class="doctor-overlay">
+                            <button class="btn-book-now">Book Appointment</button>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Sarah Johnson</h3>
+                        <p class="doctor-specialty">Cardiologist</p>
+                        <p class="doctor-exp">15 Years Experience</p>
+                        <div class="doctor-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="doctor-card-modern">
+                    <div class="doctor-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=500&fit=crop" alt="Dr. Michael Chen">
+                        <div class="doctor-overlay">
+                            <button class="btn-book-now">Book Appointment</button>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Michael Chen</h3>
+                        <p class="doctor-specialty">Neurologist</p>
+                        <p class="doctor-exp">12 Years Experience</p>
+                        <div class="doctor-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>4.9</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="doctor-card-modern">
+                    <div class="doctor-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&h=500&fit=crop" alt="Dr. Emily Davis">
+                        <div class="doctor-overlay">
+                            <button class="btn-book-now">Book Appointment</button>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Emily Davis</h3>
+                        <p class="doctor-specialty">Pediatrician</p>
+                        <p class="doctor-exp">10 Years Experience</p>
+                        <div class="doctor-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="doctor-card-modern">
+                    <div class="doctor-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&h=500&fit=crop" alt="Dr. James Wilson">
+                        <div class="doctor-overlay">
+                            <button class="btn-book-now">Book Appointment</button>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. James Wilson</h3>
+                        <p class="doctor-specialty">Orthopedic Surgeon</p>
+                        <p class="doctor-exp">18 Years Experience</p>
+                        <div class="doctor-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.8</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Section -->
+    <section id="appointment" class="appointment-modern">
+        <div class="container">
+            <div class="appointment-wrapper">
+                <div class="appointment-left">
+                    <span class="section-label">BOOK APPOINTMENT</span>
+                    <h2>Schedule Your Visit Today</h2>
+                    <p>Fill out the form and our team will get back to you within 24 hours</p>
+                    <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=500&h=600&fit=crop" alt="Medical Team">
+                </div>
+
+                <div class="appointment-right">
+                    <form id="appointmentForm" class="appointment-form-modern">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="patientName">Full Name *</label>
+                                <input type="text" id="patientName" name="patientName" placeholder="Enter your name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="mobile">Mobile Number *</label>
+                                <input type="tel" id="mobile" name="mobile" placeholder="Enter mobile number" required>
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="department">Department *</label>
+                                <select id="department" name="department" required>
+                                    <option value="">Select Department</option>
+                                    <option value="cardiology">Cardiology</option>
+                                    <option value="neurology">Neurology</option>
+                                    <option value="pediatrics">Pediatrics</option>
+                                    <option value="orthopedics">Orthopedics</option>
+                                    <option value="general">General Medicine</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="date">Preferred Date *</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Preferred Time *</label>
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="problem">Describe Your Problem *</label>
+                            <textarea id="problem" name="problem" rows="4" placeholder="Tell us about your health concern..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-calendar-check"></i>
+                            Book Appointment
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-modern">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-left">
+                    <span class="section-label">CONTACT US</span>
+                    <h2>Get in Touch</h2>
+                    <p>Have questions? We're here to help</p>
+
+                    <div class="contact-info-modern">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div>
+                                <h4>Address</h4>
+                                <p>123 Medical Street, Healthcare City, HC 12345</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@medify.com</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4>Working Hours</h4>
+                                <p>24/7 Emergency Services</p>
+                                <p>Mon-Sat: 8:00 AM - 8:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-right">
+                    <form id="contactForm" class="contact-form-modern">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <input type="text" id="contactName" placeholder="Your Name *" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="contactEmail" placeholder="Your Email *" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" id="subject" placeholder="Subject *" required>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="message" rows="5" placeholder="Your Message *" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit">
+                            <i class="fas fa-paper-plane"></i>
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners Section -->
+    <section class="partners-section">
+        <div class="container">
+            <h3>Trusted by Leading Healthcare Organizations</h3>
+            <div class="partners-grid">
+                <div class="partner-logo">
+                    <i class="fas fa-hospital"></i>
+                    <span>Deliveroo</span>
+                </div>
+                <div class="partner-logo">
+                    <i class="fas fa-heartbeat"></i>
+                    <span>Asana</span>
+                </div>
+                <div class="partner-logo">
+                    <i class="fab fa-amazon"></i>
+                    <span>Amazon</span>
+                </div>
+                <div class="partner-logo">
+                    <i class="fab fa-spotify"></i>
+                    <span>Spotify</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-modern">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <span>Medify</span>
+                    </div>
+                    <p>Your trusted healthcare partner, providing quality medical services with compassion and excellence.</p>
+                    <div class="social-links-modern">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>PRODUCT</h4>
+                    <ul>
+                        <li><a href="#services">Features</a></li>
+                        <li><a href="#services">Pricing</a></li>
+                        <li><a href="#doctors">Our Doctors</a></li>
+                        <li><a href="#appointment">Book Appointment</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>COMPANY</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>NEWSLETTER</h4>
+                    <p>Subscribe to get latest updates</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit">
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom-modern">
+                <p>&copy; 2024 Medify. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Chat Button -->
+    <a href="https://wa.me/1234567890" class="whatsapp-btn" target="_blank" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn" title="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
